@@ -1,0 +1,119 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#222;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+
+.hero{
+    background:#ffb6c1;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:40px;
+}
+
+.hero p{
+    margin:20px 0;
+}
+
+.hero button{
+    padding:12px 25px;
+    background:black;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:orange;
+}
+
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    border-radius:10px;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 0 10px gray;
+}
+
+.card img{
+    width:100%;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.card p{
+    color:red;
+    font-size:20px;
+}
+
+.card button{
+    margin-top:15px;
+    padding:10px 20px;
+    background:black;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:orange;
+}
+
+
+.about{
+    text-align:center;
+    padding:60px 30px;
+    background:white;
+}
+
+
+.contact{
+    text-align:center;
+    padding:60px 30px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
